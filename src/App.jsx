@@ -31,10 +31,10 @@ function Count({ n, s }) {
 
 function Header({ theme, setTheme }) {
   const [open, setOpen] = useState(false)
-  const nav = [['divisions', 'Divisions'], ['services', 'Services'], ['work', 'Work'], ['process', 'Process'], ['faq', 'FAQ']]
+  const nav = [['services', 'Services'], ['divisions', 'Divisions'], ['work', 'Work'], ['process', 'Process'], ['faq', 'FAQ']]
   return (
     <header className="hdr"><div className="w nav">
-      <a className="brand" href="#top"><span className="lm">B</span>{BRAND.short}</a>
+      <a className="brand" href="#top"><img src="./logo.png" alt={BRAND.name} width="541" height="386" /></a>
       <nav className={open ? 'open' : ''} aria-label="Primary">{nav.map(([id, l]) => <a key={id} href={`#${id}`} onClick={() => setOpen(false)}>{l}</a>)}</nav>
       <div className="nr">
         <button className="ic" aria-label="Toggle light and dark theme" onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}>{theme === 'dark' ? '☀' : '☾'}</button>
@@ -55,9 +55,9 @@ function Hero() {
   return (
     <div className="hero" id="top">
       <div className="rise">
-        <p className="kick">{BRAND.group} · Software, AI, talent and training</p>
-        <h1>Build the product. <span>Hire the people.</span> Grow the skills.</h1>
-        <p className="lead">{BRAND.short} brings engineering, hiring and training under one roof. Our technology arm, {BRAND.tech}, builds web, mobile, cloud and AI products, led by a hands-on engineer with 9+ years of production experience.</p>
+        <p className="kick">{BRAND.name} · Software development and AI solutions</p>
+        <h1>Web, mobile and <span>AI solutions,</span> built for your business.</h1>
+        <p className="lead">{BRAND.name} designs, builds and supports web apps, mobile apps, cloud platforms and AI solutions, led by a hands-on engineer with 9+ years of production experience. We also help you hire and train your team.</p>
         <div className="cta"><a className="btn" href="#contact">Start a project</a><a className="btn o" href={CONTACT.calendly} target="_blank" rel="noopener noreferrer">Book a free 30-minute call</a></div>
         <ul className="pts"><li>NDA available</li><li>Reply within one business day</li><li>Direct access to your lead engineer</li></ul>
       </div>
@@ -70,7 +70,7 @@ function Hero() {
 
 function Divisions() {
   return (
-    <section id="divisions"><h2>One group, four ways we help</h2><p className="sub">Pick the part you need, or combine them. A single conversation can cover your product, your team and their skills.</p>
+    <section id="divisions"><h2>One company, four ways we help</h2><p className="sub">Pick the part you need, or combine them. A single conversation can cover your product, your team and their skills.</p>
       <div className="dv">{DIVISIONS.map((d) => (
         <article key={d.k} className={'spot dcard ' + d.k} onPointerMove={spot}>
           <span className="pill">{d.tag}</span><h3>{d.name}</h3><p>{d.d}</p>
@@ -81,7 +81,7 @@ function Divisions() {
 
 function Services() {
   return (
-    <section id="services"><h2>What {BRAND.tech} builds</h2><p className="sub">Seven services, each backed by shipped work. Problems we solve, and where we have done it before.</p>
+    <section id="services"><h2>What {BRAND.name} builds</h2><p className="sub">Seven services, each backed by shipped work. Problems we solve, and where we have done it before.</p>
       <div className="sv">{SERVICES.map((s) => (
         <article key={s.h} className="spot scard" onPointerMove={spot}><h3>{s.h}</h3><p>{s.d}</p>
           <ul>{s.f.map((x) => <li key={x}>{x}</li>)}</ul><div className="pf">Proof: {s.p}</div></article>))}</div></section>
@@ -147,9 +147,9 @@ function Tech() {
 function Founder() {
   return (
     <section id="about"><div className="fd">
-      <img src="./office.jpg" alt="Manju Reddy, founder and lead engineer" loading="lazy" />
+      <img src="./manju-reddy.jpg" alt="Manju Reddy, founder and lead engineer" loading="lazy" />
       <div><h2>Led by an engineer who still builds</h2>
-        <p className="sub nm">Manju Reddy leads {BRAND.group}. With 9+ years across web, mobile, cloud and AI, Manju has shipped products for 100K+ users, architected a backend for 20K+ concurrent users, and mentored engineers on enterprise teams. You work directly with the person making the technical decisions.</p>
+        <p className="sub nm">Manju Reddy leads {BRAND.name}. With 9+ years across web, mobile, cloud and AI, Manju has shipped products for 100K+ users, architected a backend for 20K+ concurrent users, and mentored engineers on enterprise teams. You work directly with the person making the technical decisions.</p>
         <div className="cta"><a className="btn o" href={CONTACT.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a><a className="btn o" href={CONTACT.github} target="_blank" rel="noopener noreferrer">GitHub</a></div></div>
     </div></section>
   )
@@ -192,9 +192,9 @@ export default function App() {
       <main className="w">
         <Hero />
         <div className="stats">{PROOF.map((s) => <div key={s.l}><Count n={s.n} s={s.s} /><span>{s.l}</span></div>)}</div>
-        <Divisions /><Services /><Work /><Process /><Tech /><Founder /><Faq /><Contact />
+        <Services /><Divisions /><Work /><Process /><Tech /><Founder /><Faq /><Contact />
       </main>
-      <footer className="w ft"><div><b>{BRAND.group}</b><p>{DIVISIONS.map((d) => d.name).slice(0, 4).join(' · ')}</p></div><div className="fr"><a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a><a href={`tel:${CONTACT.phone}`}>{CONTACT.phoneLabel}</a><span>© {new Date().getFullYear()} {BRAND.group}</span></div></footer>
+      <footer className="w ft"><div><span className="brand"><img src="./logo.png" alt={BRAND.name} width="541" height="386" loading="lazy" /></span><p>{DIVISIONS.map((d) => d.name).join(' · ')}</p></div><div className="fr"><a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a><a href={`tel:${CONTACT.phone}`}>{CONTACT.phoneLabel}</a><span>© {new Date().getFullYear()} {BRAND.name}</span></div></footer>
     </>
   )
 }

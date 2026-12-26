@@ -1,5 +1,5 @@
 // ---- Edit these first ----
-export const BRAND = { group: 'BSM Enterprise LLP', short: 'BSM Enterprise', tech: 'AaxiomCrest Technologies' }
+export const BRAND = { name: 'BSM Enterprise' }
 export const CONTACT = { email: 'info@bsmenterprise.in', phone: '+919652167081', phoneLabel: '+91 96521 67081', whatsapp: 'https://wa.me/919652167081?text=Hi%2C%20I%27d%20like%20to%20discuss%20a%20project.', calendly: 'https://calendly.com/manjureddyb97/30min', linkedin: 'https://www.linkedin.com/in/manju-reddy-01abba213/', github: 'https://github.com/manjureddy97' }
 export const PROOF = [
   { n: 9, s: '+', l: 'years of hands-on engineering' }, { n: 100, s: 'K+', l: 'users on a video platform we scaled' },
@@ -7,11 +7,10 @@ export const PROOF = [
   { n: 40, s: '%', l: 'faster database queries after optimization' },
 ]
 export const DIVISIONS = [
-  { k: 'tech', name: 'AaxiomCrest Technologies', tag: 'Software and AI engineering', d: 'Web apps, mobile apps, cloud platforms and AI products, from first architecture to production support.', go: 'Start a software project' },
+  { k: 'tech', name: 'BSM Enterprise', tag: 'Software development and AI solutions', d: 'Web apps, mobile apps, enterprise software, cloud platforms and AI solutions, from first architecture to production support.', go: 'Start a software project' },
   { k: 'sol', name: 'BSM Solutions', tag: 'Business and technology solutions', d: 'Practical solutions for growing companies, from workflow automation to systems that connect the tools you already use.', go: 'Discuss a solution' },
   { k: 'talent', name: 'BSM Talent Solutions', tag: 'Hiring and talent sourcing', d: 'Talent sourcing, hiring support and professional development for teams that need the right people.', go: 'Hire talent' },
   { k: 'skill', name: 'BSM SkillBridge', tag: 'Industry-focused training', d: 'Hands-on training in C, Python, data structures, APIs, full stack and Generative AI, with real projects, code reviews and career mentoring.', go: 'Enquire about training' },
-  { k: 'ent', name: 'BSM Enterprise LLP', tag: 'The group', d: 'Business leadership, operations and technology initiatives that connect engineering, talent and training.', go: 'Talk to the group' },
 ]
 export const SERVICES = [
   { h: 'Web application development', d: 'Modern, responsive web platforms that scale with your business.', f: ['Customer portals, dashboards and SaaS products', 'Legacy system modernization', 'Role-based access, audit logging and secure APIs'], p: 'Partner Directory, Dhyeya, Sosin' },
