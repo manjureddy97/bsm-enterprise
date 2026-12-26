@@ -5,7 +5,9 @@
   "description": "BSM Enterprise company website (React + Vite), deployed on GitHub Pages",
   "homepage": "https://manjureddy97.github.io/bsm-enterprise",
   "type": "module",
-  "engines": { "node": ">=18" },
+  "engines": {
+    "node": ">=18"
+  },
   "scripts": {
     "dev": "vite",
     "build": "vite build",
